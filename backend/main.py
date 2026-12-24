@@ -12,6 +12,7 @@ def load_models():
 # Вывод информации об одной модели
 def show_model(model):
     print(f'\nНазвание: {model["name"]}')
+    print(f'Латинское название: {model["latin_name"]}')
     print(f'Категория: {model["category"]}')
     print(f'Описание: {model["description"]}')
     print("-" * 50)
