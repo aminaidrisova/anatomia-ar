@@ -15,13 +15,11 @@ def show_model(model):
     print(f'Латинское название: {model["latin_name"]}')
     print(f'Категория: {model["category"]}')
     print(f'Описание: {model["description"]}')
-    print("-" * 50)
 
 
 # Вывод списка всех моделей
 def show_models(models):
     print("\nСПИСОК АНАТОМИЧЕСКИХ МОДЕЛЕЙ")
-    print("=" * 50)
 
     for model in models:
         show_model(model)
